@@ -1,0 +1,123 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4687 >>
+stream
+0.12 0.25 0.42 rg 54 754 504 1.2 re f
+0.08 0.28 0.48 rg BT /F2 19 Tf 54.0 725.0 Td (TEST PLAN - LOGIN FEATURE) Tj ET
+0.35 0.38 0.42 rg BT /F1 9 Tf 54.0 707.4 Td (Status: DRAFT - pending human review. Not approved until a QA owner signs off.) Tj ET
+0.35 0.38 0.42 rg BT /F1 9 Tf 54.0 693.2 Td (Environment: QA only  |  Date: 2026-11-02) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 661.0 Td (1. Scope & Objectives) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 641.5 Td (In scope: Login using email and password, tested in the QA environment.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 624.0 Td (Out of scope: TBD - confirm whether password recovery, MFA, logout, and account registration are) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 610.5 Td (included.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 593.0 Td (Objective: Verify sign-in with email and password. The precise success state and acceptance) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 579.5 Td (criteria are TBD.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 553.0 Td (2. Gaps & Questions for the author) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 534.4 Td (1. What confirms successful login \(destination, session state, or visible confirmation\)?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 519.3 Td (2. What are the email format, required-field, whitespace, and case-sensitivity rules?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 504.1 Td (3. What behavior and messages are expected for an unknown email, incorrect password, or both?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 489.0 Td (4. Are retry limits, account lockout, throttling, or other protections in scope?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 473.9 Td (5. Are password recovery, MFA, logout, and registration in scope?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 458.7 Td (6. What is the QA URL/build, supported browser/device matrix, and approved test-account provisioning) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 446.6 Td (process?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 62.0 431.4 Td (7. Who owns execution and defect triage? What are the schedule and exit/sign-off thresholds?) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 406.3 Td (3. Test Scenarios) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 387.7 Td (TS-1 | P0 | Positive) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 374.6 Td (Scenario: Use a registered email with the correct password; verify approved successful-login outcome.) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 362.4 Td (Expected outcome: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 350.3 Td (Maps to: Login requirement; success criteria gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 333.5 Td (TS-2 | P1 | Negative) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 320.3 Td (Scenario: Use a registered email with an incorrect password; verify rejection and approved user-facing) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 308.2 Td (behavior. Details: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 296.0 Td (Maps to: Rejection behavior gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 279.2 Td (TS-3 | P1 | Negative) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 266.1 Td (Scenario: Use an unregistered email and password; verify approved rejection behavior. Details: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 253.9 Td (Maps to: Rejection behavior gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 237.1 Td (TS-4 | P1 | Boundary) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 224.0 Td (Scenario: Leave email empty and enter a password; verify documented validation behavior. Expected) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 211.8 Td (outcome: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 199.7 Td (Maps to: Input rules gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 182.9 Td (TS-5 | P1 | Boundary) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 169.7 Td (Scenario: Enter an email and leave password empty; verify documented validation behavior. Expected) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 157.6 Td (outcome: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 145.4 Td (Maps to: Input rules gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 128.6 Td (TS-6 | P1 | Boundary) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 115.5 Td (Scenario: Leave both fields empty; verify documented validation behavior. Expected outcome: TBD.) Tj ET
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 103.3 Td (Maps to: Input rules gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 9 Tf 62.0 86.5 Td (TS-7 | P2 | Negative) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 73.4 Td (Scenario: Enter malformed email and a password; verify behavior against documented email-format rules.) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 74.0 61.2 Td (Rules/outcome: TBD.) Tj ET
+0.45 0.48 0.52 rg BT /F1 8 Tf 54 28 Td (Login Feature Test Plan | Page 1 of 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3379 >>
+stream
+0.12 0.25 0.42 rg 54 754 504 1.2 re f
+0.35 0.38 0.42 rg BT /F1 8 Tf 74.0 736.0 Td (Maps to: Email-format gap.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 709.2 Td (4. Test Data & Environment) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 689.6 Td (Data: Use QA-approved test accounts. One registered account with a valid password is needed for) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 676.1 Td (TS-1; invalid or unregistered values for negative scenarios. Provisioning: TBD. Do not include) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 662.6 Td (real passwords in this plan.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 645.1 Td (Environment / flags: QA only. URL, build/version, configuration, and feature flags: TBD.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 627.6 Td (Roles / permissions: TBD - confirm applicable user roles and access expectations.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 601.1 Td (5. Risks & Assumptions) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 581.6 Td (Assumptions: The feature presents email and password inputs; QA is the sole requested) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 568.1 Td (environment; a QA test account can be provisioned \(confirm before execution\).) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 550.6 Td (Risks: Missing acceptance criteria may prevent pass/fail decisions; unsuitable QA accounts or) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 537.1 Td (unknown build/configuration may block execution.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 510.6 Td (6. Entry / Exit criteria) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 491.1 Td (Entry: QA deployment/build and URL identified; acceptance criteria and expected) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 477.6 Td (validation/rejection behavior agreed; required QA accounts available.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 460.1 Td (Exit: TBD - QA owner to define scenario completion, pass threshold, blocking-defect disposition,) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 446.6 Td (and sign-off criteria.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 420.1 Td (7. Resource Allocation) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 400.5 Td (QA owner, execution resources, and defect-triage contacts: TBD.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 374.0 Td (8. Timelines, Sprint Details) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 354.4 Td (Sprint/release, test dates, and dependencies: TBD.) Tj ET
+0.08 0.28 0.48 rg BT /F2 13 Tf 54.0 327.9 Td (HUMAN REVIEW GATE) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 308.4 Td (I assumed: Login accepts email and password; QA is the only environment; a QA test account can be) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 294.9 Td (arranged.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 277.4 Td (I could not confirm: Success destination/session behavior, field validation, error messages,) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 263.9 Td (account protections, supported clients, schedule, owners, or acceptance thresholds.) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 246.4 Td (Open questions blocking sign-off: Confirm the questions in section 2 and approve entry/exit) Tj ET
+0.12 0.16 0.20 rg BT /F1 10 Tf 62.0 232.9 Td (criteria.) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 62.0 216.4 Td (Approve or edit this draft before writing detailed test cases or automation.) Tj ET
+0.45 0.48 0.52 rg BT /F1 8 Tf 54 28 Td (Login Feature Test Plan | Page 2 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000005010 00000 n 
+0000005146 00000 n 
+0000008576 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8712
+%%EOF
